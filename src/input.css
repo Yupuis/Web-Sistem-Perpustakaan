@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@source "../public/**/*.php";
+@source "../includes/**/*.php";
+
+@theme {
+  --color-brand: #2D479D;
+  --color-brand-dark: #223678;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
